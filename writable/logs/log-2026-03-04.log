@@ -1,0 +1,18 @@
+CRITICAL - 2026-03-04 03:18:53 --> Invalid file: Update/Home.php
+#0 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Update/Home.php')
+#1 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/Common.php(1097): CodeIgniter\View\View->render('Update/Home', Array, true)
+#2 /home/maintenancees/mansy.online/app/Controllers/Main.php(53): view('Update/Home', Array)
+#3 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/CodeIgniter.php(824): App\Controllers\Main->index()
+#4 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+#5 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home/maintenancees/mansy.online/public/index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-03-04 20:18:43 --> Invalid file: Update/Home.php
+#0 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Update/Home.php')
+#1 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/Common.php(1097): CodeIgniter\View\View->render('Update/Home', Array, true)
+#2 /home/maintenancees/mansy.online/app/Controllers/Main.php(53): view('Update/Home', Array)
+#3 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/CodeIgniter.php(824): App\Controllers\Main->index()
+#4 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+#5 /home/maintenancees/mansy.online/vendor/codeigniter4/framework/system/CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home/maintenancees/mansy.online/public/index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}

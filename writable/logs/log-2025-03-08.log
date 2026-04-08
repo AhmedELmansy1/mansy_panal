@@ -1,0 +1,12 @@
+CRITICAL - 2025-03-08 22:43:09 --> Access denied for user 'mbjauvrv_hex'@'localhost' (using password: YES)
+#0 /home/unjovagf/domains/hex-mod.x10.mx/public_html/app/Views/Server/conn.php(8): mysqli_connect('localhost', 'mbjauvrv_hex', 'Mohamed1#@1', 'mbjauvrv_hex')
+#1 /home/unjovagf/domains/hex-mod.x10.mx/public_html/app/Views/Server/Server.php(3): include('/home/unjovagf/...')
+#2 /home/unjovagf/domains/hex-mod.x10.mx/public_html/vendor/codeigniter4/framework/system/View/View.php(214): include('/home/unjovagf/...')
+#3 /home/unjovagf/domains/hex-mod.x10.mx/public_html/vendor/codeigniter4/framework/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 /home/unjovagf/domains/hex-mod.x10.mx/public_html/vendor/codeigniter4/framework/system/Common.php(1097): CodeIgniter\View\View->render('Server/Server', Array, true)
+#5 /home/unjovagf/domains/hex-mod.x10.mx/public_html/app/Controllers/User.php(360): view('Server/Server', Array)
+#6 /home/unjovagf/domains/hex-mod.x10.mx/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(824): App\Controllers\User->Server()
+#7 /home/unjovagf/domains/hex-mod.x10.mx/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 /home/unjovagf/domains/hex-mod.x10.mx/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/unjovagf/domains/hex-mod.x10.mx/public_html/public/index.php(37): CodeIgniter\CodeIgniter->run()
+#10 {main}
